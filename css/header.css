@@ -1,0 +1,35 @@
+.header-section{
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  color: #666;
+  font-weight: bold;
+  font-size: 16px;
+}
+/* 왼쪽 */
+.left-icon{
+  position: absolute;
+  left: 66px;
+}
+/* 오른쪽 */
+.right-texat{
+  position: absolute;
+  right: 20px;
+  display: flex;
+  gap: 20px;
+}
+/* 중앙 로고 */
+.logo img{
+  display: block;
+  width: 120px;
+  height: 60px;
+}
+
+.left-icon,
+.right-texat p:hover{
+  color: lightblue;
+  cursor: pointer;
+
+}
